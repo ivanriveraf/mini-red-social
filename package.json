@@ -1,0 +1,20 @@
+{
+  "name": "mini-red-social",
+  "version": "1.0.0",
+  "description": "Mini red social con likes, imágenes y texto para portafolio.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "author": "Iván Rivera",
+  "license": "MIT",
+ "dependencies": {
+  "dotenv": "^16.0.0",
+  "express": "^4.19.0",
+  "multer": "^1.4.5-lts.1"
+},
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}

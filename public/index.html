@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mini red social con likes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <h1>Mini red social</h1>
+      <p>Publica textos, imágenes y da like a los posts.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Formulario para nuevo post -->
+    <section class="nuevo-post">
+      <h2>Crear nueva publicación</h2>
+      <form id="form-post">
+        <div class="campo">
+          <label for="autor">Nombre</label>
+          <input type="text" id="autor" name="autor" placeholder="Tu nombre" required />
+        </div>
+
+        <div class="campo">
+          <label for="texto">¿Qué quieres compartir?</label>
+          <textarea id="texto" name="texto" rows="3" placeholder="Escribe tu publicación..." required></textarea>
+        </div>
+
+        <div class="campo">
+          <label for="imagen">Imagen (opcional)</label>
+          <input type="file" id="imagen" name="imagen" accept="image/*" />
+        </div>
+
+        <button type="submit" class="btn-principal">Publicar</button>
+        <p id="mensaje-form" class="mensaje-form"></p>
+      </form>
+    </section>
+
+    <!-- Feed de posts -->
+    <section class="feed">
+      <h2>Últimas publicaciones</h2>
+      <div id="lista-posts" class="lista-posts">
+        <!-- Aquí se insertan los posts por JS -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Proyecto de portafolio · Mini red social con likes · Node.js + Express + Multer + DOM</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
